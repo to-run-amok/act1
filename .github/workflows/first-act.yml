@@ -1,0 +1,14 @@
+name: first-act
+on: workflow_dispatch
+jobs:
+  first-jon:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Greeting
+        run: echo "Hello World!"
+      - name: Print Goodbye
+        run: |
+            echo "Pleasue meeting you"
+            echo "See ya"
+            
+    
