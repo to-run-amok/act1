@@ -6,7 +6,9 @@ jobs:
     steps:
       - name: I am the Eggman
         run: echo "I am the walrus"
+        
   michelle:
+    needs: jean
     runs-on: windows-latest
     steps:
       - name: Pennylane
