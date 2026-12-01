@@ -1,0 +1,10 @@
+name: seconds
+on: workflow_dispatch
+jobs: 
+  jean:
+    runs-on: ubuntu-latest
+    steps:
+      - name: I am the Eggman
+        run: echo "I am the walrus"
+      
+      
